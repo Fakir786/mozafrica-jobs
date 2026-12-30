@@ -1,1 +1,252 @@
-[]
+[
+  {
+    "id": "mindy-data-annotator-51167-2026-12",
+    "title": {
+      "pt": "Anotador de Dados (Data Annotator) — Mindy Support",
+      "en": "Data Annotator — Mindy Support"
+    },
+    "company": "Mindy Support",
+    "country": "IN",
+    "location": "Remoto — Índia / APAC",
+    "work_mode": "remote",
+    "employment_type": "contract",
+    "experience_level": "entry",
+    "categories": [
+      "ai-and-data",
+      "remote-jobs",
+      "entry-level-jobs",
+      "international-jobs"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Anotação e verificação de imagens e objetos para IA. Elegibilidade: Índia / APAC. Nota sobre salário: anunciado US$ 1,10 na fonte sem unidade confirmada (mantido como não verificado).",
+      "en": "Annotation and verification of images and objects for AI. Eligibility: India / APAC. Salary note: listed as US$ 1.10 on source without confirmed unit (kept as unverified)."
+    },
+    "requirements": {
+      "pt": [
+        "Inglês nível upper-intermediate",
+        "PC com pelo menos 8 GB de RAM",
+        "Sem diploma nem experiência obrigatória"
+      ],
+      "en": [
+        "Upper-intermediate English",
+        "PC with at least 8 GB RAM",
+        "No degree or prior experience required"
+      ]
+    },
+    "apply_url": "https://jobs.lever.co/mindy/c3e438e2-0717-40d5-a168-53ed28673eee",
+    "source_url": "https://jobs.lever.co/mindy/c3e438e2-0717-40d5-a168-53ed28673eee",
+    "published_at": "2026-12-30",
+    "expires_at": "9999-12-31",
+    "verified_at": "2026-12-30",
+    "status": "draft"
+  },
+  {
+    "id": "mindy-3d-data-annotation-specialist-50946-2026-12",
+    "title": {
+      "pt": "Especialista em Anotação de Dados 3D — Mindy Support",
+      "en": "3D Data Annotation Specialist — Mindy Support"
+    },
+    "company": "Mindy Support",
+    "country": "APAC",
+    "location": "Remoto — APAC",
+    "work_mode": "remote",
+    "employment_type": "contract",
+    "experience_level": "mid",
+    "categories": [
+      "ai-and-data",
+      "remote-jobs",
+      "international-jobs"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Anotação de dados 3D com a ferramenta Cognic. Elegibilidade: APAC. Salário não verificado.",
+      "en": "3D data annotation using the Cognic tool. Eligibility: APAC. Salary unverified."
+    },
+    "requirements": {
+      "pt": [
+        "Mínimo 2 anos de experiência",
+        "Experiência obrigatória com a ferramenta Cognic",
+        "Inglês upper-intermediate ou superior"
+      ],
+      "en": [
+        "Minimum 2 years of experience",
+        "Mandatory Cognic tool experience",
+        "Upper-intermediate English or higher"
+      ]
+    },
+    "apply_url": "https://jobs.lever.co/mindy/b9a9fb55-7f72-467f-a636-bcddad92bb4d",
+    "source_url": "https://jobs.lever.co/mindy/b9a9fb55-7f72-467f-a636-bcddad92bb4d",
+    "published_at": "2026-12-30",
+    "expires_at": "9999-12-31",
+    "verified_at": "2026-12-30",
+    "status": "draft"
+  },
+  {
+    "id": "highlevel-customer-support-rep-i-2026-12",
+    "title": {
+      "pt": "Representante de Apoio ao Cliente I — HighLevel",
+      "en": "Customer Support Representative I — HighLevel"
+    },
+    "company": "HighLevel",
+    "country": "IN",
+    "location": "Remoto — Índia apenas",
+    "work_mode": "remote",
+    "employment_type": "full-time",
+    "experience_level": "entry",
+    "categories": [
+      "customer-support",
+      "remote-jobs",
+      "international-jobs"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Apoio ao cliente e resolução de problemas técnicos. Exige autorização legal para trabalhar na Índia (não é vaga mundial). Salário não verificado.",
+      "en": "Customer support and technical troubleshooting. Requires legal authorization to work in India (not worldwide). Salary unverified."
+    },
+    "requirements": {
+      "pt": [
+        "Autorização legal para trabalhar na Índia",
+        "Capacidade de apoio ao cliente e resolução de problemas técnicos"
+      ],
+      "en": [
+        "Legal authorization to work in India",
+        "Customer support and technical troubleshooting skills"
+      ]
+    },
+    "apply_url": "https://jobs.lever.co/gohighlevel/e738ad7a-4d1c-4207-a8d4-e1388128ff9d",
+    "source_url": "https://jobs.lever.co/gohighlevel/e738ad7a-4d1c-4207-a8d4-e1388128ff9d",
+    "published_at": "2026-12-30",
+    "expires_at": "9999-12-31",
+    "verified_at": "2026-12-30",
+    "status": "draft"
+  },
+  {
+    "id": "sigma-ai-portuguese-linguistic-projects-2026-12",
+    "title": {
+      "pt": "Projetos Linguísticos em Português — Sigma AI",
+      "en": "Portuguese Linguistic Projects — Sigma AI"
+    },
+    "company": "Sigma AI",
+    "country": "BR",
+    "location": "Remoto — Brasil apenas",
+    "work_mode": "remote",
+    "employment_type": "freelance",
+    "experience_level": "entry",
+    "categories": [
+      "ai-and-data",
+      "freelance-opportunities",
+      "remote-jobs",
+      "international-jobs"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Anotação, transcrição, tradução e avaliação de conteúdo em contrato freelance. Elegibilidade: Brasil apenas. Salário não verificado.",
+      "en": "Annotation, transcription, translation, and content evaluation on a freelance contract. Eligibility: Brazil only. Salary unverified."
+    },
+    "requirements": {
+      "pt": [
+        "Português e inglês fluentes",
+        "Competências básicas de PC",
+        "Elegibilidade no Brasil"
+      ],
+      "en": [
+        "Fluent Portuguese and English",
+        "Basic PC skills",
+        "Eligibility in Brazil"
+      ]
+    },
+    "apply_url": "https://careers.sigma.ai/jobs/8949186-portuguese-linguistic-projects-remote-sigma-ai",
+    "source_url": "https://careers.sigma.ai/jobs/8949186-portuguese-linguistic-projects-remote-sigma-ai",
+    "published_at": "2026-12-30",
+    "expires_at": "9999-12-31",
+    "verified_at": "2026-12-30",
+    "status": "draft"
+  },
+  {
+    "id": "dataannotation-portuguese-specialist-2026-12",
+    "title": {
+      "pt": "Especialista em Português (IA) — DataAnnotation",
+      "en": "Portuguese Specialist — DataAnnotation"
+    },
+    "company": "DataAnnotation",
+    "country": "GLOBAL",
+    "location": "Remoto — Países elegíveis por confirmar antes de ativar",
+    "work_mode": "remote",
+    "employment_type": "freelance",
+    "experience_level": "entry",
+    "categories": [
+      "ai-and-data",
+      "remote-jobs",
+      "international-jobs"
+    ],
+    "salary": {
+      "verified": true,
+      "currency": "USD",
+      "min": null,
+      "max": 40,
+      "period": "hour"
+    },
+    "description": {
+      "pt": "Avaliar traduções e respostas de IA em português. Países elegíveis por confirmar antes de ativar. Salário verificado até USD 40/hora.",
+      "en": "Evaluate AI translations and responses in Portuguese. Eligible countries to be confirmed before activating. Verified pay up to USD 40/hour."
+    },
+    "requirements": {
+      "pt": [
+        "Fluência nativa ou quase nativa em português",
+        "Inglês escrito claro",
+        "Sem diploma obrigatório"
+      ],
+      "en": [
+        "Native or near-native fluency in Portuguese",
+        "Clear written English",
+        "No degree required"
+      ]
+    },
+    "apply_url": "https://www.dataannotation.tech/job-board/portuguese-expert?projects=DA",
+    "source_url": "https://www.dataannotation.tech/job-board/portuguese-expert?projects=DA",
+    "published_at": "2026-12-30",
+    "expires_at": "9999-12-31",
+    "verified_at": "2026-12-30",
+    "status": "draft"
+  },
+  {
+    "id": "rws-search-engine-evaluator-marathi-2026-12",
+    "title": {
+      "pt": "Avaliador de Motor de Pesquisa (Marathi) — RWS TrainAI",
+      "en": "Search Engine Evaluator (Marathi) — RWS TrainAI"
+    },
+    "company": "RWS TrainAI",
+    "country": "IN",
+    "location": "Remoto — Cidades indicadas na Índia (exige Marathi)",
+    "work_mode": "remote",
+    "employment_type": "contract",
+    "experience_level": "entry",
+    "categories": [
+      "ai-and-data",
+      "remote-jobs",
+      "international-jobs"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Avaliação de resultados de pesquisa em contrato remoto. Exige conhecimento de Marathi e residência em cidades indicadas na Índia. Salário não verificado.",
+      "en": "Search result evaluation on a remote contract. Requires Marathi proficiency and residence in specified cities in India. Salary unverified."
+    },
+    "requirements": {
+      "pt": [
+        "Conhecimento de Marathi",
+        "Residência nas cidades indicadas na Índia"
+      ],
+      "en": [
+        "Marathi language proficiency",
+        "Residence in specified cities in India"
+      ]
+    },
+    "apply_url": "https://jobs.lever.co/rws/08656502-13c0-4cfa-826f-2a2b3976939d",
+    "source_url": "https://jobs.lever.co/rws/08656502-13c0-4cfa-826f-2a2b3976939d",
+    "published_at": "2026-12-30",
+    "expires_at": "9999-12-31",
+    "verified_at": "2026-12-30",
+    "status": "draft"
+  }
+]
