@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vagas Ativas | MozAfrica Jobs</title>
+  <meta name="description" content="Explore vagas reais e verificadas em Moçambique, África, mercados internacionais e trabalho remoto." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/board.css" />
+</head>
+<body data-base="../" data-title-pt="Vagas Ativas | MozAfrica Jobs" data-title-en="Active Jobs | MozAfrica Jobs">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MozAfrica Jobs</span>
+      </a>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="index.html" aria-current="page" data-i18n="navJobs">Vagas</a>
+        <a href="../categorias/index.html" data-i18n="navCategories">Categorias</a>
+        <a href="../paises/index.html" data-i18n="navCountries">Países</a>
+        <a href="../remoto/index.html" data-i18n="navRemote">Remoto</a>
+        <a href="../empregadores/index.html" data-i18n="navEmployers">Empregadores</a>
+        <a href="../sobre/index.html" data-i18n="navAbout">Sobre</a>
+        <a href="../contacto/index.html" data-i18n="navContact">Contacto</a>
+        <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1 data-lang="pt">Todas as vagas ativas verificadas</h1>
+      <h1 data-lang="en" hidden>All verified active jobs</h1>
+      <p data-lang="pt">Filtre por categoria, país, regime de trabalho ou palavra-chave. Vagas expiradas são ocultadas automaticamente.</p>
+      <p data-lang="en" hidden>Filter by category, country, work mode, or keyword. Expired listings are hidden automatically.</p>
+      <div class="search-row">
+        <input id="search-input" type="search" placeholder="Pesquisar cargo, empresa, país ou habilidade..." />
+        <select id="mode-select" aria-label="Regime de trabalho"></select>
+      </div>
+      <div id="active-filters" class="active-filters"></div>
+      <div id="category-chips" class="category-strip" role="region" aria-label="Categorias"></div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="board-content"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>MozAfrica Jobs</strong>
+        <p data-i18n="noFeeNotice">Candidaturas 100% gratuitas — nunca pagues para te candidatares.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../legal/privacidade.html" data-i18n="privacy">Privacidade</a>
+        <a href="../legal/termos.html" data-i18n="terms">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../assets/js/filters.js"></script>
+</body>
+</html>

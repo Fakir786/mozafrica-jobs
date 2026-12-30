@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade | MozAfrica Jobs</title>
+  <meta name="description" content="Política de privacidade bilingue do MozAfrica Jobs — site estático sem backend próprio e sem recolha de dados pessoais." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/board.css" />
+</head>
+<body data-title-pt="Política de Privacidade | MozAfrica Jobs" data-title-en="Privacy Policy | MozAfrica Jobs">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MozAfrica Jobs</span>
+      </a>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="../vagas/index.html" data-i18n="navJobs">Vagas</a>
+        <a href="../categorias/index.html" data-i18n="navCategories">Categorias</a>
+        <a href="../paises/index.html" data-i18n="navCountries">Países</a>
+        <a href="../remoto/index.html" data-i18n="navRemote">Remoto</a>
+        <a href="../empregadores/index.html" data-i18n="navEmployers">Empregadores</a>
+        <a href="../sobre/index.html" data-i18n="navAbout">Sobre</a>
+        <a href="../contacto/index.html" data-i18n="navContact">Contacto</a>
+        <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-lang="pt">Política de Privacidade</h1>
+      <h1 data-lang="en" hidden>Privacy Policy</h1>
+      <p data-lang="pt">Última atualização: 30 de dezembro de 2026</p>
+      <p data-lang="en" hidden>Last updated: December 30, 2026</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <article class="prose-card" data-lang="pt">
+      <h2>1. Sem backend próprio nem contas de utilizador</h2>
+      <p>O MozAfrica Jobs é um site estático alojado no GitHub Pages. Não operamos backend próprio, base de dados de candidatos, sistema de login ou formulários de candidatura internos.</p>
+
+      <h2>2. Dados recolhidos pelo portal</h2>
+      <p>Não recolhemos nome, email, telefone, currículo ou informações financeiras dos visitantes. Não vendemos nem partilhamos dados pessoais com terceiros.</p>
+
+      <h2>3. Armazenamento local (localStorage)</h2>
+      <p>O portal guarda exclusivamente a preferência de idioma escolhida (chave <code>mozafrica_lang</code>, com valor <code>pt</code> ou <code>en</code>) no <code>localStorage</code> do seu navegador. Esse valor nunca sai do seu dispositivo.</p>
+
+      <h2>4. Alojamento e registos técnicos</h2>
+      <p>Por ser alojado no GitHub Pages, o acesso às páginas pode gerar registos técnicos padrão (como endereço IP e cabeçalho do navegador) geridos pelo próprio GitHub ao abrigo da <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Declaração de Privacidade do GitHub</a>.</p>
+
+      <h2>5. Links externos e candidaturas</h2>
+      <p>Os links de candidatura direcionam para os sites oficiais dos empregadores ou fontes originais. Após sair do MozAfrica Jobs, aplicam-se as políticas de privacidade desses sites externos.</p>
+
+      <h2>6. Gratuidade e segurança</h2>
+      <p>O MozAfrica Jobs nunca cobra taxas a candidatos e não solicita senhas ou dados bancários.</p>
+    </article>
+
+    <article class="prose-card" data-lang="en" hidden>
+      <h2>1. No custom backend or user accounts</h2>
+      <p>MozAfrica Jobs is a static website hosted on GitHub Pages. We do not operate a custom backend, candidate database, login system, or internal application forms.</p>
+
+      <h2>2. Data collected by this portal</h2>
+      <p>We do not collect visitors' names, emails, phone numbers, CVs, or financial information. We never sell or share personal data with third parties.</p>
+
+      <h2>3. Local storage (localStorage)</h2>
+      <p>This portal stores only your selected display language (key <code>mozafrica_lang</code>, set to <code>pt</code> or <code>en</code>) in your browser's <code>localStorage</code>. That preference never leaves your device.</p>
+
+      <h2>4. Hosting and standard technical logs</h2>
+      <p>Because this site is hosted on GitHub Pages, page requests may generate standard technical logs (such as IP address and browser user-agent) handled by GitHub under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub General Privacy Statement</a>.</p>
+
+      <h2>5. External links and applications</h2>
+      <p>Application links lead directly to employers' official sites or original sources. Once you leave MozAfrica Jobs, the privacy policies of those external websites apply.</p>
+
+      <h2>6. Free access and safety</h2>
+      <p>MozAfrica Jobs never charges job seekers and never asks for passwords or banking details.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>MozAfrica Jobs</strong>
+        <p data-i18n="noFeeNotice">Candidaturas 100% gratuitas — nunca pagues para te candidatares.</p>
+      </div>
+      <div class="footer-links">
+        <a href="privacidade.html" aria-current="page" data-i18n="privacy">Privacidade</a>
+        <a href="termos.html" data-i18n="terms">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { initStaticPageI18n } from "../assets/js/i18n.js";
+    initStaticPageI18n();
+  </script>
+</body>
+</html>

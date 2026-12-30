@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | MozAfrica Jobs</title>
+  <meta name="description" content="Como contactar a equipa do MozAfrica Jobs, reportar vagas expiradas ou sinalizar fraudes." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/board.css" />
+</head>
+<body data-title-pt="Contacto | MozAfrica Jobs" data-title-en="Contact | MozAfrica Jobs">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MozAfrica Jobs</span>
+      </a>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="../vagas/index.html" data-i18n="navJobs">Vagas</a>
+        <a href="../categorias/index.html" data-i18n="navCategories">Categorias</a>
+        <a href="../paises/index.html" data-i18n="navCountries">Países</a>
+        <a href="../remoto/index.html" data-i18n="navRemote">Remoto</a>
+        <a href="../empregadores/index.html" data-i18n="navEmployers">Empregadores</a>
+        <a href="../sobre/index.html" data-i18n="navAbout">Sobre</a>
+        <a href="index.html" aria-current="page" data-i18n="navContact">Contacto</a>
+        <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-lang="pt">Contacto</h1>
+      <h1 data-lang="en" hidden>Contact</h1>
+      <p data-lang="pt">Canal público oficial para dúvidas, correções, reporte de vagas expiradas ou alertas de fraude.</p>
+      <p data-lang="en" hidden>Official public channel for questions, corrections, expired-job reports, or scam alerts.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <article class="prose-card" data-lang="pt">
+      <h2>Canal oficial</h2>
+      <p>O MozAfrica Jobs opera sem backend próprio nem formulários de recolha de dados. Para comunicar connosco — seja para reportar um link quebrado, pedir a remoção de uma vaga expirada ou sugerir uma melhoria — utilize os <em>Issues</em> públicos no GitHub:</p>
+      <p>
+        <a class="btn-primary" href="https://github.com/Fakir786/mozafrica-jobs/issues" target="_blank" rel="noopener noreferrer">Abrir Issue no GitHub</a>
+      </p>
+
+      <h2>Aviso de segurança para candidatos</h2>
+      <div class="notice-box">
+        Nunca pague taxas para se candidatar, nunca envie dinheiro móvel ou transferências bancárias para entrevistas, e nunca partilhe senhas, códigos OTP ou documentos sensíveis em canais públicos.
+      </div>
+    </article>
+
+    <article class="prose-card" data-lang="en" hidden>
+      <h2>Official channel</h2>
+      <p>MozAfrica Jobs runs without a custom backend or data-collection forms. To reach us — report a broken link, request removal of an expired listing, or suggest an improvement — use public GitHub <em>Issues</em>:</p>
+      <p>
+        <a class="btn-primary" href="https://github.com/Fakir786/mozafrica-jobs/issues" target="_blank" rel="noopener noreferrer">Open a GitHub Issue</a>
+      </p>
+
+      <h2>Safety notice for job seekers</h2>
+      <div class="notice-box">
+        Never pay fees to apply, never send mobile money or bank transfers for interviews, and never share passwords, OTP codes, or sensitive personal documents in public channels.
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>MozAfrica Jobs</strong>
+        <p data-i18n="noFeeNotice">Candidaturas 100% gratuitas — nunca pagues para te candidatares.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../legal/privacidade.html" data-i18n="privacy">Privacidade</a>
+        <a href="../legal/termos.html" data-i18n="terms">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { initStaticPageI18n } from "../assets/js/i18n.js";
+    initStaticPageI18n();
+  </script>
+</body>
+</html>

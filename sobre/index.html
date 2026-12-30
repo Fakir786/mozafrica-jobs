@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre | MozAfrica Jobs</title>
+  <meta name="description" content="Conheça a missão, princípios de verificação e arquitetura gratuita do MozAfrica Jobs." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/board.css" />
+</head>
+<body data-title-pt="Sobre | MozAfrica Jobs" data-title-en="About | MozAfrica Jobs">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MozAfrica Jobs</span>
+      </a>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="../vagas/index.html" data-i18n="navJobs">Vagas</a>
+        <a href="../categorias/index.html" data-i18n="navCategories">Categorias</a>
+        <a href="../paises/index.html" data-i18n="navCountries">Países</a>
+        <a href="../remoto/index.html" data-i18n="navRemote">Remoto</a>
+        <a href="../empregadores/index.html" data-i18n="navEmployers">Empregadores</a>
+        <a href="index.html" aria-current="page" data-i18n="navAbout">Sobre</a>
+        <a href="../contacto/index.html" data-i18n="navContact">Contacto</a>
+        <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-lang="pt">Sobre o MozAfrica Jobs</h1>
+      <h1 data-lang="en" hidden>About MozAfrica Jobs</h1>
+      <p data-lang="pt">Um portal bilingue independente, simples e gratuito para ligar talento em Moçambique e África a oportunidades reais.</p>
+      <p data-lang="en" hidden>An independent, simple, and free bilingual portal connecting talent across Mozambique and Africa with real opportunities.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <article class="prose-card" data-lang="pt">
+      <h2>A nossa missão</h2>
+      <p>Facilitar o acesso a vagas reais em Moçambique, África, mercados internacionais e trabalho remoto, em português e inglês, sem anúncios enganosos e sem barreiras financeiras para candidatos.</p>
+
+      <h2>Princípios estritos</h2>
+      <ul>
+        <li><strong>Zero vagas inventadas:</strong> nunca criamos cargos, empresas, salários ou links fictícios. Quando não há vagas verificadas, o portal apresenta um estado vazio transparente.</li>
+        <li><strong>Candidaturas 100% gratuitas:</strong> nunca cobramos aos candidatos. Todas as candidaturas acontecem diretamente no site oficial do empregador.</li>
+        <li><strong>Expiração automática:</strong> oportunidades com <code>expires_at</code> anterior à data atual são ocultadas da listagem e não recebem metadados <code>JobPosting</code>.</li>
+        <li><strong>Orçamento zero e código aberto:</strong> construído com HTML, CSS e JavaScript estático alojado no GitHub Pages, sem backend próprio nem recolha de contas.</li>
+      </ul>
+
+      <h2>Validação automatizada</h2>
+      <p>Os ficheiros de dados em <code>data/</code> são validados automaticamente através do GitHub Actions para garantir sintaxe JSON válida, IDs únicos, campos obrigatórios e URLs seguros em <code>https://</code>.</p>
+    </article>
+
+    <article class="prose-card" data-lang="en" hidden>
+      <h2>Our mission</h2>
+      <p>Make it easier to find real jobs across Mozambique, Africa, international markets, and remote work — in both Portuguese and English — without misleading listings or fees for job seekers.</p>
+
+      <h2>Strict principles</h2>
+      <ul>
+        <li><strong>Zero fabricated listings:</strong> we never invent roles, companies, salaries, or apply links. When no verified jobs exist, the board shows a transparent empty state.</li>
+        <li><strong>100% free to apply:</strong> we never charge candidates. Applications always take place directly on the employer's official site.</li>
+        <li><strong>Automatic expiration:</strong> listings whose <code>expires_at</code> date has passed are hidden from the board and excluded from <code>JobPosting</code> structured data.</li>
+        <li><strong>Zero-budget static architecture:</strong> built with plain HTML, CSS, and JavaScript hosted on GitHub Pages, with no custom backend or user accounts.</li>
+      </ul>
+
+      <h2>Automated validation</h2>
+      <p>Data files under <code>data/</code> are automatically validated via GitHub Actions to enforce valid JSON syntax, unique IDs, required fields, and <code>https://</code> URLs.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>MozAfrica Jobs</strong>
+        <p data-i18n="noFeeNotice">Candidaturas 100% gratuitas — nunca pagues para te candidatares.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../legal/privacidade.html" data-i18n="privacy">Privacidade</a>
+        <a href="../legal/termos.html" data-i18n="terms">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { initStaticPageI18n } from "../assets/js/i18n.js";
+    initStaticPageI18n();
+  </script>
+</body>
+</html>

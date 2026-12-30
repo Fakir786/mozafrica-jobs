@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Categorias | MozAfrica Jobs</title>
+  <meta name="description" content="As 15 categorias canónicas de emprego do MozAfrica Jobs em português e inglês." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/board.css" />
+</head>
+<body data-title-pt="Categorias | MozAfrica Jobs" data-title-en="Categories | MozAfrica Jobs">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MozAfrica Jobs</span>
+      </a>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="../vagas/index.html" data-i18n="navJobs">Vagas</a>
+        <a href="index.html" aria-current="page" data-i18n="navCategories">Categorias</a>
+        <a href="../paises/index.html" data-i18n="navCountries">Países</a>
+        <a href="../remoto/index.html" data-i18n="navRemote">Remoto</a>
+        <a href="../empregadores/index.html" data-i18n="navEmployers">Empregadores</a>
+        <a href="../sobre/index.html" data-i18n="navAbout">Sobre</a>
+        <a href="../contacto/index.html" data-i18n="navContact">Contacto</a>
+        <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-lang="pt">Categorias de Emprego</h1>
+      <h1 data-lang="en" hidden>Job Categories</h1>
+      <p data-lang="pt">Explore as 15 categorias canónicas do portal. Os contadores refletem apenas vagas ativas verificadas.</p>
+      <p data-lang="en" hidden>Browse the portal's 15 canonical categories. Counts reflect verified active jobs only.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="categories-grid" class="card-grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>MozAfrica Jobs</strong>
+        <p data-i18n="noFeeNotice">Candidaturas 100% gratuitas — nunca pagues para te candidatares.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../legal/privacidade.html" data-i18n="privacy">Privacidade</a>
+        <a href="../legal/termos.html" data-i18n="terms">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { getLocale, setLocale, applyBilingualBlocks, t } from "../assets/js/i18n.js";
+
+    let lang = getLocale();
+    let categories = [];
+    let activeJobs = [];
+
+    const escapeHtml = (v) => String(v ?? "")
+      .replaceAll("&", "&amp;").replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#39;");
+
+    const todayIso = () => new Date().toISOString().slice(0, 10);
+    const isActive = (job) =>
+      job && ["active", "featured"].includes(job.status) &&
+      typeof job.apply_url === "string" && job.apply_url.startsWith("https://") &&
+      typeof job.source_url === "string" && job.source_url.startsWith("https://") &&
+      (!job.expires_at || job.expires_at >= todayIso());
+
+    function render() {
+      applyBilingualBlocks(lang);
+      document.title = lang === "en" ? document.body.dataset.titleEn : document.body.dataset.titlePt;
+
+      const grid = document.getElementById("categories-grid");
+      if (!grid) return;
+
+      grid.innerHTML = categories.map((cat) => {
+        const count = activeJobs.filter((j) => Array.isArray(j.categories) && j.categories.includes(cat.id)).length;
+        const label = count === 1
+          ? (lang === "en" ? "1 active job" : "1 vaga ativa")
+          : (lang === "en" ? `${count} active jobs` : `${count} vagas ativas`);
+        return `
+          <a class="info-card" href="../vagas/index.html?category=${encodeURIComponent(cat.id)}">
+            <h2>${escapeHtml(cat[lang] || cat.pt)}</h2>
+            <span>${escapeHtml(label)}</span>
+          </a>
+        `;
+      }).join("");
+    }
+
+    document.getElementById("lang-toggle")?.addEventListener("click", () => {
+      lang = setLocale(lang === "pt" ? "en" : "pt");
+      render();
+    });
+
+    (async () => {
+      try {
+        const [taxRes, jobsRes] = await Promise.all([
+          fetch("../data/taxonomies.json"),
+          fetch("../data/jobs-active.json")
+        ]);
+        const tax = await taxRes.json();
+        const jobs = await jobsRes.json();
+        categories = Array.isArray(tax.categories) ? tax.categories : [];
+        activeJobs = Array.isArray(jobs) ? jobs.filter(isActive) : [];
+        render();
+      } catch {
+        applyBilingualBlocks(lang);
+        const grid = document.getElementById("categories-grid");
+        if (grid) grid.innerHTML = `<div class="empty-state">${escapeHtml(t(lang, "loadError"))}</div>`;
+      }
+    })();
+  </script>
+</body>
+</html>

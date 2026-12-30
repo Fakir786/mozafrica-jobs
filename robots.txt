@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://fakir786.github.io/mozafrica-jobs/sitemap.xml
+

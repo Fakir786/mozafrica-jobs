@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Empregadores | MozAfrica Jobs</title>
+  <meta name="description" content="Como submeter vagas reais e verificadas no MozAfrica Jobs sem intermediários." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/board.css" />
+</head>
+<body data-title-pt="Empregadores | MozAfrica Jobs" data-title-en="Employers | MozAfrica Jobs">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MozAfrica Jobs</span>
+      </a>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="../vagas/index.html" data-i18n="navJobs">Vagas</a>
+        <a href="../categorias/index.html" data-i18n="navCategories">Categorias</a>
+        <a href="../paises/index.html" data-i18n="navCountries">Países</a>
+        <a href="../remoto/index.html" data-i18n="navRemote">Remoto</a>
+        <a href="index.html" aria-current="page" data-i18n="navEmployers">Empregadores</a>
+        <a href="../sobre/index.html" data-i18n="navAbout">Sobre</a>
+        <a href="../contacto/index.html" data-i18n="navContact">Contacto</a>
+        <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-lang="pt">Para Empregadores</h1>
+      <h1 data-lang="en" hidden>For Employers</h1>
+      <p data-lang="pt">Divulgue vagas reais e verificadas com ligação direta para a sua página oficial de candidaturas.</p>
+      <p data-lang="en" hidden>Share real, verified job listings that link directly to your official application page.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <article class="prose-card" data-lang="pt">
+      <h2>Critérios obrigatórios de publicação</h2>
+      <p>O MozAfrica Jobs publica exclusivamente oportunidades verificadas e não cobra taxas aos candidatos. Para manter a integridade do portal, cada vaga precisa cumprir:</p>
+      <ul>
+        <li>Link oficial de candidatura (<code>apply_url</code>) e fonte original (<code>source_url</code>) em <strong>https://</strong>.</li>
+        <li>Nome real do empregador, país, localização, regime de trabalho e data de expiração (<code>expires_at</code>).</li>
+        <li>Título, descrição e requisitos em português e/ou inglês, sem salários estimados ou inventados.</li>
+        <li>Nenhuma cobrança, depósito ou pedido de documentos financeiros aos candidatos.</li>
+      </ul>
+
+      <h2>Como submeter uma vaga</h2>
+      <p>O portal funciona de forma estática e transparente via GitHub Pages (sem backend próprio). Para submeter uma vaga verificada, abra um <em>Issue</em> ou <em>Pull Request</em> no repositório oficial com os dados estruturados segundo <code>data/job-schema.json</code>.</p>
+      <p>
+        <a class="btn-primary" href="https://github.com/Fakir786/mozafrica-jobs/issues" target="_blank" rel="noopener noreferrer">Submeter via GitHub</a>
+      </p>
+
+      <div class="notice-box">
+        <strong>Transparência:</strong> nunca publique senhas, tokens, dados pessoais privados ou informações confidenciais em submissões públicas.
+      </div>
+    </article>
+
+    <article class="prose-card" data-lang="en" hidden>
+      <h2>Mandatory listing criteria</h2>
+      <p>MozAfrica Jobs only publishes verified opportunities and never charges job seekers. To keep the board trustworthy, every listing must include:</p>
+      <ul>
+        <li>Official application link (<code>apply_url</code>) and original source (<code>source_url</code>) using <strong>https://</strong>.</li>
+        <li>Real employer name, country, location, work mode, and expiration date (<code>expires_at</code>).</li>
+        <li>Title, description, and requirements in Portuguese and/or English, with no guessed or fabricated salaries.</li>
+        <li>Zero fees, deposits, or financial document requests directed at candidates.</li>
+      </ul>
+
+      <h2>How to submit a job</h2>
+      <p>The portal runs as a transparent static site on GitHub Pages (no custom backend). To submit a verified listing, open an <em>Issue</em> or <em>Pull Request</em> on the official repository following <code>data/job-schema.json</code>.</p>
+      <p>
+        <a class="btn-primary" href="https://github.com/Fakir786/mozafrica-jobs/issues" target="_blank" rel="noopener noreferrer">Submit via GitHub</a>
+      </p>
+
+      <div class="notice-box">
+        <strong>Transparency:</strong> never include passwords, tokens, private personal data, or confidential details in public submissions.
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>MozAfrica Jobs</strong>
+        <p data-i18n="noFeeNotice">Candidaturas 100% gratuitas — nunca pagues para te candidatares.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../legal/privacidade.html" data-i18n="privacy">Privacidade</a>
+        <a href="../legal/termos.html" data-i18n="terms">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { initStaticPageI18n } from "../assets/js/i18n.js";
+    initStaticPageI18n();
+  </script>
+</body>
+</html>

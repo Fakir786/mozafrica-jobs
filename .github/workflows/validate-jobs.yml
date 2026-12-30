@@ -1,0 +1,122 @@
+name: Validate MozAfrica Jobs Data
+
+on:
+  push:
+    paths:
+      - "data/**"
+      - ".github/workflows/validate-jobs.yml"
+  pull_request:
+    paths:
+      - "data/**"
+      - ".github/workflows/validate-jobs.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Validate JSON syntax, unique IDs, required fields, and https URLs
+        shell: node
+        run: |
+          const fs = require("fs");
+          const required = [
+            "id", "title", "company", "country", "location", "work_mode",
+            "employment_type", "experience_level", "categories", "description",
+            "requirements", "apply_url", "source_url", "published_at",
+            "expires_at", "verified_at", "status"
+          ];
+          const validEmployment = ["full-time", "part-time", "contract", "internship", "freelance"];
+          const validExperience = ["entry", "mid", "senior", "lead", "student"];
+          const idPattern = /^[a-z0-9-]+$/;
+          const datePattern = /^\d{4}-\d{2}-\d{2}$/;
+
+          const taxonomies = JSON.parse(fs.readFileSync("data/taxonomies.json", "utf8"));
+          JSON.parse(fs.readFileSync("data/job-schema.json", "utf8"));
+
+          if (!Array.isArray(taxonomies.categories) || taxonomies.categories.length !== 15) {
+            throw new Error("taxonomies.json must define 15 canonical categories");
+          }
+          const validCategoryIds = new Set(taxonomies.categories.map((c) => c.id));
+          const validWorkModes = new Set((taxonomies.work_modes || []).map((m) => m.id));
+          const validStatuses = new Set(taxonomies.statuses || ["draft", "active", "featured", "expired"]);
+
+          const active = JSON.parse(fs.readFileSync("data/jobs-active.json", "utf8"));
+          const archive = JSON.parse(fs.readFileSync("data/jobs-archive.json", "utf8"));
+
+          if (!Array.isArray(active)) throw new Error("jobs-active.json must be an array");
+          if (!Array.isArray(archive)) throw new Error("jobs-archive.json must be an array");
+
+          const seenIds = new Set();
+
+          function validateHttpsUrl(url, field, jobId) {
+            if (typeof url !== "string" || !url.startsWith("https://")) {
+              throw new Error(`Job ${jobId}: ${field} must start with https://`);
+            }
+            new URL(url);
+          }
+
+          function validateList(list, fileName) {
+            for (const job of list) {
+              if (!job || typeof job !== "object") {
+                throw new Error(`${fileName}: job entry must be an object`);
+              }
+              for (const key of required) {
+                if (!(key in job) || job[key] === null || job[key] === undefined) {
+                  throw new Error(`${fileName}: Job ${job.id || "?"} missing required field "${key}"`);
+                }
+              }
+              if (!idPattern.test(job.id)) {
+                throw new Error(`${fileName}: Invalid job id "${job.id}"`);
+              }
+              if (seenIds.has(job.id)) {
+                throw new Error(`Duplicate job id detected: "${job.id}"`);
+              }
+              seenIds.add(job.id);
+
+              if (!job.title || typeof job.title.pt !== "string" || typeof job.title.en !== "string") {
+                throw new Error(`Job ${job.id}: title must include pt and en strings`);
+              }
+              if (!job.description || typeof job.description.pt !== "string" || typeof job.description.en !== "string") {
+                throw new Error(`Job ${job.id}: description must include pt and en strings`);
+              }
+              if (!job.requirements || !Array.isArray(job.requirements.pt) || !Array.isArray(job.requirements.en)) {
+                throw new Error(`Job ${job.id}: requirements must include pt and en arrays`);
+              }
+              if (!validWorkModes.has(job.work_mode)) {
+                throw new Error(`Job ${job.id}: invalid work_mode "${job.work_mode}"`);
+              }
+              if (!validEmployment.includes(job.employment_type)) {
+                throw new Error(`Job ${job.id}: invalid employment_type "${job.employment_type}"`);
+              }
+              if (!validExperience.includes(job.experience_level)) {
+                throw new Error(`Job ${job.id}: invalid experience_level "${job.experience_level}"`);
+              }
+              if (!validStatuses.has(job.status)) {
+                throw new Error(`Job ${job.id}: invalid status "${job.status}"`);
+              }
+              if (!Array.isArray(job.categories) || job.categories.length === 0) {
+                throw new Error(`Job ${job.id}: categories must be a non-empty array`);
+              }
+              for (const catId of job.categories) {
+                if (!validCategoryIds.has(catId)) {
+                  throw new Error(`Job ${job.id}: unknown category "${catId}"`);
+                }
+              }
+
+              validateHttpsUrl(job.apply_url, "apply_url", job.id);
+              validateHttpsUrl(job.source_url, "source_url", job.id);
+
+              for (const dateField of ["published_at", "expires_at", "verified_at"]) {
+                if (!datePattern.test(job[dateField])) {
+                  throw new Error(`Job ${job.id}: ${dateField} must use YYYY-MM-DD`);
+                }
+              }
+            }
+          }
+
+          validateList(active, "data/jobs-active.json");
+          validateList(archive, "data/jobs-archive.json");
+          console.log(`Validated ${active.length} active job(s), ${archive.length} archived job(s), and ${taxonomies.categories.length} categories.`);

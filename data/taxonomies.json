@@ -1,0 +1,27 @@
+{
+  "default_locale": "pt",
+  "supported_locales": ["pt", "en"],
+  "categories": [
+    { "id": "jobs-in-mozambique", "pt": "Empregos em Moçambique", "en": "Jobs in Mozambique" },
+    { "id": "jobs-in-africa", "pt": "Empregos em África", "en": "Jobs in Africa" },
+    { "id": "international-jobs", "pt": "Empregos Internacionais", "en": "International Jobs" },
+    { "id": "remote-jobs", "pt": "Trabalho Remoto", "en": "Remote Jobs" },
+    { "id": "freelance-opportunities", "pt": "Oportunidades Freelance", "en": "Freelance Opportunities" },
+    { "id": "entry-level-jobs", "pt": "Vagas Iniciais (Entry-Level)", "en": "Entry-Level Jobs" },
+    { "id": "internships", "pt": "Estágios", "en": "Internships" },
+    { "id": "ai-and-data", "pt": "Inteligência Artificial e Dados", "en": "Artificial Intelligence and Data" },
+    { "id": "customer-support", "pt": "Apoio ao Cliente", "en": "Customer Support" },
+    { "id": "administration-and-operations", "pt": "Administração e Operações", "en": "Administration and Operations" },
+    { "id": "engineering-and-technology", "pt": "Engenharia e Tecnologia", "en": "Engineering and Technology" },
+    { "id": "finance", "pt": "Finanças", "en": "Finance" },
+    { "id": "sales-and-marketing", "pt": "Vendas e Marketing", "en": "Sales and Marketing" },
+    { "id": "education", "pt": "Educação", "en": "Education" },
+    { "id": "other-opportunities", "pt": "Outras Oportunidades", "en": "Other Opportunities" }
+  ],
+  "work_modes": [
+    { "id": "remote", "pt": "Remoto", "en": "Remote" },
+    { "id": "hybrid", "pt": "Híbrido", "en": "Hybrid" },
+    { "id": "onsite", "pt": "Presencial", "en": "On-site" }
+  ],
+  "statuses": ["draft", "active", "featured", "expired"]
+}

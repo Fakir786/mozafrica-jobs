@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Países | MozAfrica Jobs</title>
+  <meta name="description" content="Explore vagas ativas verificadas por país em Moçambique, África e mercados internacionais." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/board.css" />
+</head>
+<body data-title-pt="Países | MozAfrica Jobs" data-title-en="Countries | MozAfrica Jobs">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MozAfrica Jobs</span>
+      </a>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="../vagas/index.html" data-i18n="navJobs">Vagas</a>
+        <a href="../categorias/index.html" data-i18n="navCategories">Categorias</a>
+        <a href="index.html" aria-current="page" data-i18n="navCountries">Países</a>
+        <a href="../remoto/index.html" data-i18n="navRemote">Remoto</a>
+        <a href="../empregadores/index.html" data-i18n="navEmployers">Empregadores</a>
+        <a href="../sobre/index.html" data-i18n="navAbout">Sobre</a>
+        <a href="../contacto/index.html" data-i18n="navContact">Contacto</a>
+        <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-lang="pt">Vagas por País e Região</h1>
+      <h1 data-lang="en" hidden>Jobs by Country &amp; Region</h1>
+      <p data-lang="pt">Acesso rápido a vagas em Moçambique, África e mercados internacionais. Os países listados abaixo refletem apenas vagas ativas verificadas.</p>
+      <p data-lang="en" hidden>Quick access to opportunities in Mozambique, Africa, and international markets. Countries listed below reflect verified active jobs only.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="section-block">
+      <div class="section-heading">
+        <h2 data-lang="pt">Atalhos Regionais</h2>
+        <h2 data-lang="en" hidden>Regional Shortcuts</h2>
+      </div>
+      <div class="card-grid" style="margin-top:0.75rem;">
+        <a class="info-card" href="../vagas/index.html?category=jobs-in-mozambique">
+          <h3 data-lang="pt">Empregos em Moçambique</h3>
+          <h3 data-lang="en" hidden>Jobs in Mozambique</h3>
+          <span data-lang="pt">Filtrar oportunidades locais</span>
+          <span data-lang="en" hidden>Filter local opportunities</span>
+        </a>
+        <a class="info-card" href="../vagas/index.html?category=jobs-in-africa">
+          <h3 data-lang="pt">Empregos em África</h3>
+          <h3 data-lang="en" hidden>Jobs in Africa</h3>
+          <span data-lang="pt">Filtrar vagas no continente</span>
+          <span data-lang="en" hidden>Filter continent-wide roles</span>
+        </a>
+        <a class="info-card" href="../vagas/index.html?category=international-jobs">
+          <h3 data-lang="pt">Empregos Internacionais</h3>
+          <h3 data-lang="en" hidden>International Jobs</h3>
+          <span data-lang="pt">Filtrar vagas fora de África</span>
+          <span data-lang="en" hidden>Filter global opportunities</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-heading">
+        <h2 data-lang="pt">Países com Vagas Ativas</h2>
+        <h2 data-lang="en" hidden>Countries with Active Jobs</h2>
+      </div>
+      <div id="countries-container"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>MozAfrica Jobs</strong>
+        <p data-i18n="noFeeNotice">Candidaturas 100% gratuitas — nunca pagues para te candidatares.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../legal/privacidade.html" data-i18n="privacy">Privacidade</a>
+        <a href="../legal/termos.html" data-i18n="terms">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { getLocale, setLocale, applyBilingualBlocks, t } from "../assets/js/i18n.js";
+
+    let lang = getLocale();
+    let activeJobs = [];
+
+    const escapeHtml = (v) => String(v ?? "")
+      .replaceAll("&", "&amp;").replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#39;");
+
+    const todayIso = () => new Date().toISOString().slice(0, 10);
+    const isActive = (job) =>
+      job && ["active", "featured"].includes(job.status) &&
+      typeof job.apply_url === "string" && job.apply_url.startsWith("https://") &&
+      typeof job.source_url === "string" && job.source_url.startsWith("https://") &&
+      (!job.expires_at || job.expires_at >= todayIso());
+
+    function render() {
+      applyBilingualBlocks(lang);
+      document.title = lang === "en" ? document.body.dataset.titleEn : document.body.dataset.titlePt;
+
+      const container = document.getElementById("countries-container");
+      if (!container) return;
+
+      const counts = new Map();
+      for (const job of activeJobs) {
+        const c = (job.country || "").trim();
+        if (!c) continue;
+        counts.set(c, (counts.get(c) || 0) + 1);
+      }
+
+      if (counts.size === 0) {
+        container.innerHTML = `<div class="empty-state">${escapeHtml(t(lang, "noJobs"))}</div>`;
+        return;
+      }
+
+      const sorted = Array.from(counts.entries()).sort((a, b) => a[0].localeCompare(b[0]));
+      container.innerHTML = `<div class="card-grid" style="margin-top:0.75rem;">${sorted.map(([country, count]) => {
+        const label = count === 1
+          ? (lang === "en" ? "1 active job" : "1 vaga ativa")
+          : (lang === "en" ? `${count} active jobs` : `${count} vagas ativas`);
+        return `
+          <a class="info-card" href="../vagas/index.html?country=${encodeURIComponent(country)}">
+            <h3>${escapeHtml(country)}</h3>
+            <span>${escapeHtml(label)}</span>
+          </a>
+        `;
+      }).join("")}</div>`;
+    }
+
+    document.getElementById("lang-toggle")?.addEventListener("click", () => {
+      lang = setLocale(lang === "pt" ? "en" : "pt");
+      render();
+    });
+
+    (async () => {
+      try {
+        const res = await fetch("../data/jobs-active.json");
+        const jobs = await res.json();
+        activeJobs = Array.isArray(jobs) ? jobs.filter(isActive) : [];
+        render();
+      } catch {
+        applyBilingualBlocks(lang);
+        const container = document.getElementById("countries-container");
+        if (container) container.innerHTML = `<div class="empty-state">${escapeHtml(t(lang, "loadError"))}</div>`;
+      }
+    })();
+  </script>
+</body>
+</html>

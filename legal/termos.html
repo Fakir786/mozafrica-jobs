@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Termos de Uso | MozAfrica Jobs</title>
+  <meta name="description" content="Termos de uso bilingues do MozAfrica Jobs — candidaturas 100% gratuitas, fontes oficiais verificadas e sem backend próprio." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/board.css" />
+</head>
+<body data-title-pt="Termos de Uso | MozAfrica Jobs" data-title-en="Terms of Use | MozAfrica Jobs">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MozAfrica Jobs</span>
+      </a>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="../vagas/index.html" data-i18n="navJobs">Vagas</a>
+        <a href="../categorias/index.html" data-i18n="navCategories">Categorias</a>
+        <a href="../paises/index.html" data-i18n="navCountries">Países</a>
+        <a href="../remoto/index.html" data-i18n="navRemote">Remoto</a>
+        <a href="../empregadores/index.html" data-i18n="navEmployers">Empregadores</a>
+        <a href="../sobre/index.html" data-i18n="navAbout">Sobre</a>
+        <a href="../contacto/index.html" data-i18n="navContact">Contacto</a>
+        <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-lang="pt">Termos de Uso</h1>
+      <h1 data-lang="en" hidden>Terms of Use</h1>
+      <p data-lang="pt">Última atualização: 30 de dezembro de 2026</p>
+      <p data-lang="en" hidden>Last updated: December 30, 2026</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <article class="prose-card" data-lang="pt">
+      <h2>1. Finalidade e gratuidade</h2>
+      <p>O MozAfrica Jobs é um portal informativo bilingue que indexa oportunidades de emprego verificadas. O acesso e a consulta são <strong>100% gratuitos para candidatos</strong> — nunca cobramos taxas para pesquisa ou candidatura.</p>
+
+      <h2>2. Sem backend próprio e sem intermediação</h2>
+      <p>Não mantemos contas, não processamos currículos e não atuamos como agência de recrutamento. Todas as candidaturas são realizadas diretamente no site oficial do empregador através de links <code>https://</code>.</p>
+
+      <h2>3. Rigor e expiração de vagas</h2>
+      <p>Cada vaga publicada inclui uma fonte original verificável e uma data de expiração (<code>expires_at</code>). Vagas expiradas são ocultadas automaticamente e não recebem dados estruturados <code>JobPosting</code>. Ainda assim, o empregador pode encerrar o processo seletivo antes da data indicada.</p>
+
+      <h2>4. Isenção de responsabilidade</h2>
+      <p>Não garantimos entrevistas, contratações nem a disponibilidade contínua de páginas externas. Recomendamos que confirme sempre o domínio oficial do empregador antes de enviar dados pessoais.</p>
+
+      <h2>5. Conduta e denúncias</h2>
+      <p>Se identificar uma vaga suspeita, expirada ou fraudulenta, comunique através dos <a href="https://github.com/Fakir786/mozafrica-jobs/issues" target="_blank" rel="noopener noreferrer">Issues do repositório</a>.</p>
+    </article>
+
+    <article class="prose-card" data-lang="en" hidden>
+      <h2>1. Purpose and free access</h2>
+      <p>MozAfrica Jobs is a bilingual informational portal indexing verified job opportunities. Access and browsing are <strong>100% free for job seekers</strong> — we never charge fees to search or apply.</p>
+
+      <h2>2. No custom backend or intermediation</h2>
+      <p>We do not maintain accounts, process CVs, or act as a recruitment agency. All applications happen directly on the employer's official site via <code>https://</code> links.</p>
+
+      <h2>3. Accuracy and job expiration</h2>
+      <p>Every published listing includes a verifiable original source and an expiration date (<code>expires_at</code>). Expired listings are automatically hidden and excluded from <code>JobPosting</code> structured data. However, employers may close a role before the listed expiration date.</p>
+
+      <h2>4. Disclaimer</h2>
+      <p>We do not guarantee interviews, hiring outcomes, or uninterrupted availability of external websites. Always verify the employer's official domain before submitting personal details.</p>
+
+      <h2>5. Reporting issues</h2>
+      <p>If you spot a suspicious, expired, or fraudulent listing, please report it via <a href="https://github.com/Fakir786/mozafrica-jobs/issues" target="_blank" rel="noopener noreferrer">repository Issues</a>.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>MozAfrica Jobs</strong>
+        <p data-i18n="noFeeNotice">Candidaturas 100% gratuitas — nunca pagues para te candidatares.</p>
+      </div>
+      <div class="footer-links">
+        <a href="privacidade.html" data-i18n="privacy">Privacidade</a>
+        <a href="termos.html" aria-current="page" data-i18n="terms">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { initStaticPageI18n } from "../assets/js/i18n.js";
+    initStaticPageI18n();
+  </script>
+</body>
+</html>
