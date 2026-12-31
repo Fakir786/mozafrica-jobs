@@ -230,7 +230,7 @@ def fetch_reliefweb() -> list[dict]:
     payload = {
         "limit": RELIEFWEB_LIMIT,
         "offset": 0,
-        "profile": "list",
+        "profile": "full",
         "sort": ["date:desc"],
         "query": {"value": "Mozambique OR Africa"},
     }
