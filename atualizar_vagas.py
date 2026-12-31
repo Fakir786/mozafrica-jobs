@@ -69,9 +69,9 @@ def clean_text(value: Any) -> str:
     """Remove HTML e normaliza espaços sem inventar conteúdo."""
     if not value:
         return ""
-    text = re.sub(r"(?is)<(script|style).*?>.*?</\\1>", " ", str(value))
+    text = re.sub(r"(?is)<(script|style).*?>.*?</\1>", " ", str(value))
     text = re.sub(r"(?s)<[^>]+>", " ", text)
-    return re.sub(r"\\s+", " ", html.unescape(text)).strip()
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
 
 def as_date(value: Any) -> str | None:
     if value in (None, ""):
