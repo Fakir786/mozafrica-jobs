@@ -20,6 +20,13 @@
         "pt": "Organizações internacionais e ONGs",
         "en": "International organizations & NGOs"
       }
+    },
+    {
+      "id": "companies_recruiting",
+      "title": {
+        "pt": "Empresas que recrutam em Moçambique",
+        "en": "Companies recruiting in Mozambique"
+      }
     }
   ],
   "portals": [
@@ -113,6 +120,71 @@
         "en": "Official job vacancies and opportunities page at UNICEF Mozambique."
       },
       "url": "https://www.unicef.org/mozambique/vagas-de-emprego"
+    },
+    {
+      "id": "vodacom-mocambique",
+      "category": "companies_recruiting",
+      "name": {
+        "pt": "Vodacom Moçambique",
+        "en": "Vodacom Mozambique"
+      },
+      "description": {
+        "pt": "Vagas em tecnologia, operações, M-Pesa e retalho em Moçambique.",
+        "en": "Technology, operations, M-Pesa, and retail roles in Mozambique."
+      },
+      "url": "https://careers.vodafone.com/mozambique/"
+    },
+    {
+      "id": "tmcel",
+      "category": "companies_recruiting",
+      "name": {
+        "pt": "Tmcel",
+        "en": "Tmcel"
+      },
+      "description": {
+        "pt": "Página oficial de recrutamento da operadora nacional de telecomunicações.",
+        "en": "Official careers page of the national telecommunications operator."
+      },
+      "url": "https://www.tmcel.mz/carreiras/"
+    },
+    {
+      "id": "millennium-bim",
+      "category": "companies_recruiting",
+      "name": {
+        "pt": "Millennium bim",
+        "en": "Millennium bim"
+      },
+      "description": {
+        "pt": "Oportunidades na banca em balcões e áreas corporativas em Moçambique.",
+        "en": "Banking opportunities across branches and corporate teams in Mozambique."
+      },
+      "url": "https://www.millenniumbim.co.mz/pt/institucional/o-banco/carreira"
+    },
+    {
+      "id": "standard-bank-mocambique",
+      "category": "companies_recruiting",
+      "name": {
+        "pt": "Standard Bank Moçambique",
+        "en": "Standard Bank Mozambique"
+      },
+      "description": {
+        "pt": "Página oficial de carreiras e candidatura espontânea do Standard Bank em Moçambique.",
+        "en": "Official careers and general application page for Standard Bank in Mozambique."
+      },
+      "url": "https://www.standardbank.co.mz/Carreiras"
+    },
+    {
+      "id": "incm",
+      "category": "companies_recruiting",
+      "name": {
+        "pt": "INCM (Autoridade Reguladora das Comunicações)",
+        "en": "INCM (Communications Regulatory Authority)"
+      },
+      "description": {
+        "pt": "Concursos e oportunidades oficiais no setor das comunicações em Moçambique.",
+        "en": "Official recruitment notices in Mozambique's communications sector."
+      },
+      "url": "https://www.incm.gov.mz/recrutamento/"
     }
   ]
 }
