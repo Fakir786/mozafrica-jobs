@@ -248,5 +248,347 @@
     "expires_at": "2027-01-30",
     "verified_at": "2026-12-31",
     "status": "active"
+  },
+  {
+    "id": "contact-operador-combustiveis-beira-2026-12",
+    "title": {
+      "pt": "Operador de Combustíveis Líquidos (M/F)",
+      "en": "Liquid Fuels Operator (M/F)"
+    },
+    "company": "CONTACT Moçambique",
+    "country": "MZ",
+    "location": "Beira, Sofala",
+    "work_mode": "onsite",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "categories": [
+      "jobs-in-mozambique",
+      "administration-and-operations"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Oportunidade para Operador de Combustíveis Líquidos (M/F) na Beira, Sofala, divulgada pela CONTACT Moçambique. Consulte os detalhes completos e requisitos na página oficial.",
+      "en": "Opening for a Liquid Fuels Operator (M/F) in Beira, Sofala, listed by CONTACT Mozambique. Check full details and requirements on the official page."
+    },
+    "requirements": {
+      "pt": [],
+      "en": []
+    },
+    "apply_url": "https://www.contact.co.mz/pt/recrutamento/ofertas-de-emprego",
+    "source_url": "https://www.contact.co.mz/pt/recrutamento/ofertas-de-emprego",
+    "published_at": "2026-12-31",
+    "expires_at": "2027-01-30",
+    "verified_at": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "contact-planeador-beira-2026-12",
+    "title": {
+      "pt": "Planeador (M/F)",
+      "en": "Planner (M/F)"
+    },
+    "company": "CONTACT Moçambique",
+    "country": "MZ",
+    "location": "Beira, Sofala",
+    "work_mode": "onsite",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "categories": [
+      "jobs-in-mozambique",
+      "administration-and-operations"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Oportunidade para Planeador (M/F) na Beira, Sofala, divulgada pela CONTACT Moçambique. Consulte os detalhes completos e requisitos na página oficial.",
+      "en": "Opening for a Planner (M/F) in Beira, Sofala, listed by CONTACT Mozambique. Check full details and requirements on the official page."
+    },
+    "requirements": {
+      "pt": [],
+      "en": []
+    },
+    "apply_url": "https://www.contact.co.mz/pt/recrutamento/ofertas-de-emprego",
+    "source_url": "https://www.contact.co.mz/pt/recrutamento/ofertas-de-emprego",
+    "published_at": "2026-12-31",
+    "expires_at": "2027-01-30",
+    "verified_at": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "contact-operador-empilhadora-marracuene-2026-12",
+    "title": {
+      "pt": "Operador de Empilhadora (M/F)",
+      "en": "Forklift Operator (M/F)"
+    },
+    "company": "CONTACT Moçambique",
+    "country": "MZ",
+    "location": "Marracuene, Maputo",
+    "work_mode": "onsite",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "categories": [
+      "jobs-in-mozambique",
+      "administration-and-operations"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Oportunidade para Operador de Empilhadora (M/F) em Marracuene, Maputo, divulgada pela CONTACT Moçambique. Consulte os detalhes completos e requisitos na página oficial.",
+      "en": "Opening for a Forklift Operator (M/F) in Marracuene, Maputo, listed by CONTACT Mozambique. Check full details and requirements on the official page."
+    },
+    "requirements": {
+      "pt": [],
+      "en": []
+    },
+    "apply_url": "https://www.contact.co.mz/pt/recrutamento/ofertas-de-emprego",
+    "source_url": "https://www.contact.co.mz/pt/recrutamento/ofertas-de-emprego",
+    "published_at": "2026-12-31",
+    "expires_at": "2027-01-30",
+    "verified_at": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "contact-cost-administrator-maputo-2026-12",
+    "title": {
+      "pt": "Cost Administrator (M/F)",
+      "en": "Cost Administrator (M/F)"
+    },
+    "company": "CONTACT Moçambique",
+    "country": "MZ",
+    "location": "Maputo",
+    "work_mode": "onsite",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "categories": [
+      "jobs-in-mozambique",
+      "finance",
+      "administration-and-operations"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Oportunidade para Cost Administrator (M/F) em Maputo, divulgada pela CONTACT Moçambique. Consulte os detalhes completos e requisitos na página oficial.",
+      "en": "Opening for a Cost Administrator (M/F) in Maputo, listed by CONTACT Mozambique. Check full details and requirements on the official page."
+    },
+    "requirements": {
+      "pt": [],
+      "en": []
+    },
+    "apply_url": "https://www.contact.co.mz/pt/recrutamento/ofertas-de-emprego",
+    "source_url": "https://www.contact.co.mz/pt/recrutamento/ofertas-de-emprego",
+    "published_at": "2026-12-31",
+    "expires_at": "2027-01-30",
+    "verified_at": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "technoedif-engenheiro-electrotecnico-mz-2026-12",
+    "title": {
+      "pt": "Engenheiro(a) Electrotécnico (M/F)",
+      "en": "Electrical Engineer (M/F)"
+    },
+    "company": "Technoedif Engenharia, S.A.",
+    "country": "MZ",
+    "location": "Moçambique",
+    "work_mode": "onsite",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "categories": [
+      "jobs-in-mozambique",
+      "engineering-and-technology"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Oportunidade para Engenheiro(a) Electrotécnico (M/F) em Moçambique na Technoedif Engenharia, S.A. Consulte os detalhes completos e requisitos na fonte indicada.",
+      "en": "Opening for an Electrical Engineer (M/F) in Mozambique at Technoedif Engenharia, S.A. Check full details and requirements on the listed source."
+    },
+    "requirements": {
+      "pt": [],
+      "en": []
+    },
+    "apply_url": "https://www.net-empregos.com/emprego-mocambique.asp",
+    "source_url": "https://www.net-empregos.com/emprego-mocambique.asp",
+    "published_at": "2026-12-31",
+    "expires_at": "2027-01-30",
+    "verified_at": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "engflow-senior-data-analyst-customer-value-2026-12",
+    "title": {
+      "pt": "Analista de Dados Sénior, Valor ao Cliente",
+      "en": "Senior Data Analyst, Customer Value"
+    },
+    "company": "EngFlow",
+    "country": "GLOBAL",
+    "location": "Remote (Africa, Europe, Middle East)",
+    "work_mode": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "categories": [
+      "remote-jobs",
+      "jobs-in-africa",
+      "international-jobs",
+      "ai-and-data"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Posição remota na EngFlow para análise de dados e valor ao cliente. Regiões elegíveis indicadas: África, Europa e Médio Oriente.",
+      "en": "Remote role at EngFlow focused on data analysis and customer value. Listed eligible regions: Africa, Europe, and Middle East."
+    },
+    "requirements": {
+      "pt": [],
+      "en": []
+    },
+    "apply_url": "https://dynamitejobs.com/country/remote-jobs-in-mozambique",
+    "source_url": "https://dynamitejobs.com/country/remote-jobs-in-mozambique",
+    "published_at": "2026-12-31",
+    "expires_at": "2027-01-30",
+    "verified_at": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "wikimedia-committee-support-specialist-2026-12",
+    "title": {
+      "pt": "Especialista de Apoio a Comités, Affiliations Committee",
+      "en": "Committee Support Specialist, Affiliations Committee"
+    },
+    "company": "Wikimedia Foundation",
+    "country": "GLOBAL",
+    "location": "Remote (Africa, US, Europe, LatAm)",
+    "work_mode": "remote",
+    "employment_type": "contract",
+    "experience_level": "mid",
+    "categories": [
+      "remote-jobs",
+      "jobs-in-africa",
+      "international-jobs",
+      "administration-and-operations"
+    ],
+    "salary": {
+      "verified": true,
+      "currency": "USD",
+      "min": 33.7,
+      "max": 52.2,
+      "period": "hour"
+    },
+    "description": {
+      "pt": "Posição remota na Wikimedia Foundation de apoio ao Affiliations Committee. Regiões elegíveis indicadas: África, EUA, Europa e América Latina. Salário indicado: USD 33.7 – 52.2/hora.",
+      "en": "Remote role at the Wikimedia Foundation supporting the Affiliations Committee. Listed eligible regions: Africa, US, Europe, and LatAm. Listed pay: USD 33.7 – 52.2/hour."
+    },
+    "requirements": {
+      "pt": [],
+      "en": []
+    },
+    "apply_url": "https://dynamitejobs.com/country/remote-jobs-in-mozambique",
+    "source_url": "https://dynamitejobs.com/country/remote-jobs-in-mozambique",
+    "published_at": "2026-12-31",
+    "expires_at": "2027-01-30",
+    "verified_at": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "generation-global-recruitment-specialist-2026-12",
+    "title": {
+      "pt": "Especialista Global de Recrutamento (6 meses Remoto)",
+      "en": "Global Recruitment Specialist (6 months Remote)"
+    },
+    "company": "Generation",
+    "country": "GLOBAL",
+    "location": "Remote (Africa, UK, Europe)",
+    "work_mode": "remote",
+    "employment_type": "contract",
+    "experience_level": "mid",
+    "categories": [
+      "remote-jobs",
+      "jobs-in-africa",
+      "international-jobs",
+      "administration-and-operations"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Contrato remoto de 6 meses na Generation na área de recrutamento global. Regiões elegíveis indicadas: África, Reino Unido e Europa.",
+      "en": "6-month remote contract at Generation in global recruitment. Listed eligible regions: Africa, UK, and Europe."
+    },
+    "requirements": {
+      "pt": [],
+      "en": []
+    },
+    "apply_url": "https://dynamitejobs.com/country/remote-jobs-in-mozambique",
+    "source_url": "https://dynamitejobs.com/country/remote-jobs-in-mozambique",
+    "published_at": "2026-12-31",
+    "expires_at": "2027-01-30",
+    "verified_at": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "day-translations-localization-project-manager-2026-12",
+    "title": {
+      "pt": "Gestor de Projetos de Localização",
+      "en": "Localization Project Manager"
+    },
+    "company": "Day Translations",
+    "country": "GLOBAL",
+    "location": "Remote (Worldwide)",
+    "work_mode": "remote",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "categories": [
+      "remote-jobs",
+      "international-jobs",
+      "administration-and-operations"
+    ],
+    "salary": null,
+    "description": {
+      "pt": "Posição remota mundial na Day Translations para gestão de projetos de localização. Consulte os detalhes completos na fonte indicada.",
+      "en": "Worldwide remote role at Day Translations managing localization projects. Check full details on the listed source."
+    },
+    "requirements": {
+      "pt": [],
+      "en": []
+    },
+    "apply_url": "https://dynamitejobs.com/country/remote-jobs-in-mozambique",
+    "source_url": "https://dynamitejobs.com/country/remote-jobs-in-mozambique",
+    "published_at": "2026-12-31",
+    "expires_at": "2027-01-30",
+    "verified_at": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "enveritas-product-manager-data-platform-2026-12",
+    "title": {
+      "pt": "Gestor de Produto, Plataforma de Dados",
+      "en": "Product Manager, Data Platform"
+    },
+    "company": "Enveritas",
+    "country": "GLOBAL",
+    "location": "Remote (Worldwide)",
+    "work_mode": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "categories": [
+      "remote-jobs",
+      "international-jobs",
+      "ai-and-data",
+      "engineering-and-technology"
+    ],
+    "salary": {
+      "verified": true,
+      "currency": "USD",
+      "min": 135000,
+      "max": 155000,
+      "period": "year"
+    },
+    "description": {
+      "pt": "Posição remota mundial na Enveritas para gestão de produto da plataforma de dados. Salário indicado: USD 135.000 – 155.000/ano.",
+      "en": "Worldwide remote role at Enveritas leading the data platform product. Listed salary: USD 135,000 – 155,000/year."
+    },
+    "requirements": {
+      "pt": [],
+      "en": []
+    },
+    "apply_url": "https://dynamitejobs.com/country/remote-jobs-in-mozambique",
+    "source_url": "https://dynamitejobs.com/country/remote-jobs-in-mozambique",
+    "published_at": "2026-12-31",
+    "expires_at": "2027-01-30",
+    "verified_at": "2026-12-31",
+    "status": "active"
   }
 ]
