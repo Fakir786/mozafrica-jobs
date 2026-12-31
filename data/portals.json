@@ -1,0 +1,118 @@
+{
+  "categories": [
+    {
+      "id": "mozambique_portals",
+      "title": {
+        "pt": "Sites de emprego em Moçambique",
+        "en": "Job boards in Mozambique"
+      }
+    },
+    {
+      "id": "recruitment_agencies",
+      "title": {
+        "pt": "Agências de recrutamento",
+        "en": "Recruitment agencies"
+      }
+    },
+    {
+      "id": "international_orgs",
+      "title": {
+        "pt": "Organizações internacionais e ONGs",
+        "en": "International organizations & NGOs"
+      }
+    }
+  ],
+  "portals": [
+    {
+      "id": "mmo-emprego",
+      "category": "mozambique_portals",
+      "name": {
+        "pt": "MMO Emprego",
+        "en": "MMO Emprego"
+      },
+      "description": {
+        "pt": "Portal moçambicano com anúncios de vagas e oportunidades publicadas em várias províncias.",
+        "en": "Mozambican job board featuring vacancy listings across multiple provinces."
+      },
+      "url": "https://emprego.mmo.co.mz/"
+    },
+    {
+      "id": "njobs",
+      "category": "mozambique_portals",
+      "name": {
+        "pt": "nJOBS",
+        "en": "nJOBS"
+      },
+      "description": {
+        "pt": "Plataforma de divulgação de vagas de emprego e concursos em Moçambique.",
+        "en": "Platform listing job vacancies and recruitment notices in Mozambique."
+      },
+      "url": "https://njobs.co.mz/vagas-de-emprego/"
+    },
+    {
+      "id": "emprego-co-mz",
+      "category": "mozambique_portals",
+      "name": {
+        "pt": "emprego.co.mz",
+        "en": "emprego.co.mz"
+      },
+      "description": {
+        "pt": "Portal de emprego dedicado ao mercado de trabalho moçambicano.",
+        "en": "Job portal dedicated to the Mozambican labor market."
+      },
+      "url": "https://www.emprego.co.mz/"
+    },
+    {
+      "id": "jornal-noticias-emprego",
+      "category": "mozambique_portals",
+      "name": {
+        "pt": "Jornal de Notícias – Emprego",
+        "en": "Jornal de Notícias – Jobs"
+      },
+      "description": {
+        "pt": "Secção de emprego associada ao Jornal de Notícias em Moçambique.",
+        "en": "Jobs section associated with Jornal de Notícias in Mozambique."
+      },
+      "url": "https://emprego.jornalnoticias.co.mz/"
+    },
+    {
+      "id": "sapo-emprego-moz",
+      "category": "mozambique_portals",
+      "name": {
+        "pt": "SAPO Emprego (Moçambique)",
+        "en": "SAPO Emprego (Mozambique)"
+      },
+      "description": {
+        "pt": "Pesquisa de ofertas de emprego relacionadas com Moçambique no SAPO Emprego.",
+        "en": "Job offers search filtered for Mozambique on SAPO Emprego."
+      },
+      "url": "https://emprego.sapo.pt/offers?search=mo%C3%A7ambique"
+    },
+    {
+      "id": "contact-mocambique",
+      "category": "recruitment_agencies",
+      "name": {
+        "pt": "CONTACT Moçambique",
+        "en": "CONTACT Mozambique"
+      },
+      "description": {
+        "pt": "Página de ofertas de recrutamento da agência CONTACT em Moçambique.",
+        "en": "Recruitment openings page from the CONTACT agency in Mozambique."
+      },
+      "url": "https://www.contact.co.mz/pt/recrutamento/ofertas-de-emprego"
+    },
+    {
+      "id": "unicef-mocambique",
+      "category": "international_orgs",
+      "name": {
+        "pt": "UNICEF Moçambique",
+        "en": "UNICEF Mozambique"
+      },
+      "description": {
+        "pt": "Página oficial de vagas de emprego e oportunidades na UNICEF Moçambique.",
+        "en": "Official job vacancies and opportunities page at UNICEF Mozambique."
+      },
+      "url": "https://www.unicef.org/mozambique/vagas-de-emprego"
+    }
+  ]
+}

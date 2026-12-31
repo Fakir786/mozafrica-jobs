@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portais de Emprego | MozAfrica Jobs</title>
+  <meta name="description" content="Diretório bilingue de portais de emprego, agências de recrutamento e organizações internacionais em Moçambique." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/board.css" />
+</head>
+<body data-title-pt="Portais de Emprego | MozAfrica Jobs" data-title-en="Job Portals | MozAfrica Jobs">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MozAfrica Jobs</span>
+      </a>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="../vagas/index.html" data-i18n="navJobs">Vagas</a>
+        <a href="../categorias/index.html" data-i18n="navCategories">Categorias</a>
+        <a href="../paises/index.html" data-i18n="navCountries">Países</a>
+        <a href="../remoto/index.html" data-i18n="navRemote">Remoto</a>
+        <a href="index.html" aria-current="page" data-i18n="navPortals">Portais</a>
+        <a href="../empregadores/index.html" data-i18n="navEmployers">Empregadores</a>
+        <a href="../sobre/index.html" data-i18n="navAbout">Sobre</a>
+        <a href="../contacto/index.html" data-i18n="navContact">Contacto</a>
+        <button id="lang-toggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-lang="pt">Portais de Emprego</h1>
+      <h1 data-lang="en" hidden>Job Portals</h1>
+      <p data-lang="pt">Diretório de fontes externas oficiais em Moçambique: sites de emprego, agências de recrutamento e organizações internacionais.</p>
+      <p data-lang="en" hidden>Directory of official external sources in Mozambique: job boards, recruitment agencies, and international organizations.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="notice-box" data-lang="pt">
+      Fontes externas verificadas — não constituem parceria oficial nem substituem a verificação na página de origem. Nunca pague para se candidatar.
+    </div>
+    <div class="notice-box" data-lang="en" hidden>
+      Verified external sources — they do not constitute an official partnership nor replace verification on the original source page. Never pay to apply.
+    </div>
+
+    <div id="portals-content"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>MozAfrica Jobs</strong>
+        <p data-i18n="noFeeNotice">Candidaturas 100% gratuitas — nunca pagues para te candidatares.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../legal/privacidade.html" data-i18n="privacy">Privacidade</a>
+        <a href="../legal/termos.html" data-i18n="terms">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../assets/js/portals.js"></script>
+</body>
+</html>
