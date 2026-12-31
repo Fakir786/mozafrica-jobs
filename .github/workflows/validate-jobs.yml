@@ -19,8 +19,9 @@ jobs:
         with:
           node-version: "20"
       - name: Validate JSON syntax, unique IDs, required fields, and https URLs
-        shell: node
+        shell: bash
         run: |
+          node <<'EOF'
           const fs = require("fs");
           const required = [
             "id", "title", "company", "country", "location", "work_mode",
@@ -120,3 +121,4 @@ jobs:
           validateList(active, "data/jobs-active.json");
           validateList(archive, "data/jobs-archive.json");
           console.log(`Validated ${active.length} active job(s), ${archive.length} archived job(s), and ${taxonomies.categories.length} categories.`);
+          EOF
