@@ -1,0 +1,122 @@
+{
+  "freelance_boards": [
+    {
+      "id": "upwork-data-entry",
+      "name": {
+        "pt": "Upwork — Data Entry",
+        "en": "Upwork — Data Entry"
+      },
+      "description": {
+        "pt": "Listagem geral de projetos freelance de introdução de dados. Não corresponde a uma vaga individual garantida.",
+        "en": "General directory of freelance data entry projects. Does not represent a guaranteed individual vacancy."
+      },
+      "url": "https://www.upwork.com/freelance-jobs/data-entry/"
+    },
+    {
+      "id": "upwork-virtual-assistant",
+      "name": {
+        "pt": "Upwork — Virtual Assistant",
+        "en": "Upwork — Virtual Assistant"
+      },
+      "description": {
+        "pt": "Listagem geral de projetos freelance para assistente virtual. Não corresponde a uma vaga individual garantida.",
+        "en": "General directory of freelance virtual assistant projects. Does not represent a guaranteed individual vacancy."
+      },
+      "url": "https://www.upwork.com/freelance-jobs/virtual-assistant/"
+    },
+    {
+      "id": "peopleperhour-data-entry",
+      "name": {
+        "pt": "PeoplePerHour — Data Entry",
+        "en": "PeoplePerHour — Data Entry"
+      },
+      "description": {
+        "pt": "Listagem geral de projetos freelance de introdução de dados no PeoplePerHour. Não corresponde a uma vaga individual garantida.",
+        "en": "General directory of freelance data entry projects on PeoplePerHour. Does not represent a guaranteed individual vacancy."
+      },
+      "url": "https://www.peopleperhour.com/freelance-data-entry-jobs"
+    }
+  ],
+  "multi_background_tracks": [
+    {
+      "id": "administration-and-management",
+      "name": {
+        "pt": "Administração e Gestão",
+        "en": "Administration & Management"
+      },
+      "status": "pending_verification"
+    },
+    {
+      "id": "accounting-and-finance",
+      "name": {
+        "pt": "Contabilidade e Finanças",
+        "en": "Accounting & Finance"
+      },
+      "status": "pending_verification"
+    },
+    {
+      "id": "engineering-and-electrical",
+      "name": {
+        "pt": "Engenharia e Eletricidade",
+        "en": "Engineering & Electrical"
+      },
+      "status": "pending_verification"
+    },
+    {
+      "id": "it-and-technology",
+      "name": {
+        "pt": "Informática e Tecnologia",
+        "en": "IT & Technology"
+      },
+      "status": "pending_verification"
+    },
+    {
+      "id": "human-resources",
+      "name": {
+        "pt": "Recursos Humanos",
+        "en": "Human Resources"
+      },
+      "status": "pending_verification"
+    },
+    {
+      "id": "marketing-and-communications",
+      "name": {
+        "pt": "Marketing e Comunicação",
+        "en": "Marketing & Communications"
+      },
+      "status": "pending_verification"
+    },
+    {
+      "id": "education-and-training",
+      "name": {
+        "pt": "Educação e Formação",
+        "en": "Education & Training"
+      },
+      "status": "pending_verification"
+    },
+    {
+      "id": "health-and-sciences",
+      "name": {
+        "pt": "Saúde e Ciências",
+        "en": "Health & Sciences"
+      },
+      "status": "pending_verification"
+    },
+    {
+      "id": "logistics-and-transport",
+      "name": {
+        "pt": "Logística e Transportes",
+        "en": "Logistics & Transport"
+      },
+      "status": "pending_verification"
+    },
+    {
+      "id": "social-sciences-and-development",
+      "name": {
+        "pt": "Ciências Sociais e Desenvolvimento",
+        "en": "Social Sciences & Development"
+      },
+      "status": "pending_verification"
+    }
+  ]
+}
